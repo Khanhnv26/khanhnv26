@@ -1,8 +1,4 @@
 <div align="center">
-  <img src="assets/header_banner.png" width="100%" style="border-radius: 8px;" alt="Nguyen Van Khanh — Pixel Art Banner"/>
-</div>
-
-<div align="center">
   <img src="assets/terminal_banner.svg" width="100%" alt="Nguyen Van Khanh — Terminal Window"/>
 </div>
 
