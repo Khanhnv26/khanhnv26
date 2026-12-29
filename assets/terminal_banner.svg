@@ -64,23 +64,23 @@
     </text>
 
     <text x="26" y="216">
-      <tspan fill="#38BDF8" font-weight="600">ROLE     </tspan> <tspan fill="#64748B">::</tspan> <tspan fill="#F1F5F9" font-weight="600">Java Backend Software Engineer</tspan> <tspan fill="#64748B">&#183;</tspan> <tspan fill="#E2E8F0">Distributed Systems &amp; Cloud-Native</tspan>
+      <tspan fill="#38BDF8" font-weight="600">ROLE     </tspan> <tspan fill="#64748B">::</tspan> <tspan fill="#F1F5F9" font-weight="600">System Integration Engineer</tspan> <tspan fill="#64748B">&#183;</tspan> <tspan fill="#E2E8F0">Distributed Systems &amp; Cloud-Native</tspan>
     </text>
 
     <text x="26" y="241">
-      <tspan fill="#FBBF24" font-weight="600">AFFIL    </tspan> <tspan fill="#64748B">::</tspan> <tspan fill="#E2E8F0">FPT University Hanoi</tspan> <tspan fill="#64748B">(SE Final-Year)</tspan> <tspan fill="#64748B">&#8226;</tspan> <tspan fill="#E2E8F0">VNPT Cloud</tspan> <tspan fill="#64748B">(Java Backend Intern)</tspan>
+      <tspan fill="#FBBF24" font-weight="600">AFFIL    </tspan> <tspan fill="#64748B">::</tspan> <tspan fill="#E2E8F0">FPT University Hanoi</tspan> <tspan fill="#64748B">(SE Final-Year)</tspan> <tspan fill="#64748B">&#8226;</tspan> <tspan fill="#E2E8F0">VNPT Cloud</tspan> <tspan fill="#64748B">(System Integration Engineer)</tspan>
     </text>
 
     <text x="26" y="266">
-      <tspan fill="#34D399" font-weight="600">CORE     </tspan> <tspan fill="#64748B">::</tspan> <tspan fill="#E2E8F0">High-Throughput Microservices &#183; Event-Driven Architecture &#183; C++ Optimization</tspan>
+      <tspan fill="#34D399" font-weight="600">CORE     </tspan> <tspan fill="#64748B">::</tspan> <tspan fill="#E2E8F0">System Integration &#183; Event-Driven Architecture &#183; Rust &amp; C++ Systems</tspan>
     </text>
 
     <text x="26" y="291">
-      <tspan fill="#F472B6" font-weight="600">STATUS   </tspan> <tspan fill="#64748B">::</tspan> <tspan fill="#34D399" font-weight="600">&#x25CF; System Ready</tspan> <tspan fill="#64748B">&#8212;</tspan> <tspan fill="#E2E8F0">Architecting scalable platforms &amp; engineering reliable code</tspan>
+      <tspan fill="#F472B6" font-weight="600">STATUS   </tspan> <tspan fill="#64748B">::</tspan> <tspan fill="#34D399" font-weight="600">&#x25CF; System Ready</tspan> <tspan fill="#64748B">&#8212;</tspan> <tspan fill="#E2E8F0">Integrating scalable platforms &amp; engineering reliable code</tspan>
     </text>
 
     <text x="26" y="318">
-      <tspan fill="#38BDF8" font-weight="600">khanhnv26@cloud-node</tspan><tspan fill="#64748B">:</tspan><tspan fill="#A78BFA" font-weight="600">~/workspace</tspan><tspan fill="#64748B">$</tspan> <tspan fill="#F8FAFC">git commit -m "feat: ship rock-solid distributed systems" </tspan><tspan class="cursor" fill="#38BDF8">&#x2588;</tspan>
+      <tspan fill="#38BDF8" font-weight="600">khanhnv26@cloud-node</tspan><tspan fill="#64748B">:</tspan><tspan fill="#A78BFA" font-weight="600">~/workspace</tspan><tspan fill="#64748B">$</tspan> <tspan fill="#F8FAFC">git commit -m "feat: integrate resilient distributed systems" </tspan><tspan class="cursor" fill="#38BDF8">&#x2588;</tspan>
     </text>
   </g>
 </svg>

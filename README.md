@@ -5,11 +5,11 @@
 <div align="center">
   <br/>
   <a href="https://github.com/Khanhnv26">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=740&height=40&lines=Hi+there!+%F0%9F%91%8B+I'm+Nguyen+Van+Khanh;Java+Backend+Engineer+%E2%9A%A1;Distributed+Systems+%26+Microservices+%F0%9F%8C%8A;Apache+Kafka+Event-Driven+Architecture+%F0%9F%9A%80;Redis+Distributed+Caching+%26+Locks+%F0%9F%94%A5;C%2B%2B+Algorithm+Optimization+%26+IoT+%F0%9F%A7%A9" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=740&height=40&lines=Hi+there!+%F0%9F%91%8B+I'm+Nguyen+Van+Khanh;System+Integration+Engineer+%E2%9A%A1;Distributed+Systems+%26+Microservices+%F0%9F%8C%8A;Apache+Kafka+Event-Driven+Architecture+%F0%9F%9A%80;Redis+Distributed+Caching+%26+Locks+%F0%9F%94%A5;Rust+%26+C%2B%2B+Systems+Engineering+%26+IoT+%F0%9F%A7%A9" alt="Typing SVG" />
   </a>
 
   <p>
-    🎓 Final-year Software Engineering student @ <b>FPT University Hanoi</b> &middot; 💼 Java Backend Intern @ <b>VNPT Cloud</b>
+    🎓 Final-year Software Engineering student @ <b>FPT University Hanoi</b> &middot; 💼 System Integration Engineer @ <b>VNPT Cloud</b>
   </p>
 
   <p>
